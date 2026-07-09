@@ -1,0 +1,1472 @@
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet" />
+    <title>GlimmerSelltto | Terms of Service (TOS)</title>
+    <meta property="og:title" content="GlimmerSelltto | Terms of Service (TOS)" />
+    <meta property="og:image" content="main.png" />
+    
+    <meta property="og:description" content="GlimmerSelltto | Terms of Service (TOS)" />
+    <meta name="description" content="GlimmerSelltto | Terms of Service (TOS)" />
+    <link rel="shortcut icon" href="main.png" type="image/x-icon" />
+    
+
+    <style>
+      :root{
+        --cb-1: #0f2480;
+        --cb-2: #f97616;
+        --cb-3: #3554d1;
+        --cb-4: #7D74B5;
+        --cb-5: #f9bc16;
+      }
+
+      *{
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body{
+        direction: ltr;
+        font-family: 'Eczar', sans-serif !important;
+        font-size: clamp(14px, 4vw, 18px);
+        margin: 0;
+        padding: 0px;
+        line-height: 1.5;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      p{
+        padding: 0;
+        margin: 0;
+      }
+
+      p, li{
+        padding: 6px 0;
+        line-height: 2.5;
+      }
+
+      li{
+        margin: 0 6px;
+      }
+
+      a{
+        text-decoration: none;
+        color: inherit;
+        cursor: pointer;
+      }
+
+      img{
+        display: block;
+        max-width: 100%;
+        max-height: 100%;
+      }
+
+      ul{
+        margin: 0;
+        padding: 0;
+      }
+
+      .container{
+        width: auto;
+        padding-right: 20px;
+        padding-left: 20px;
+        margin-right: auto;
+        margin-left: auto;
+      }
+
+      @media screen and (min-width: 480px) {
+        .container{
+        max-width: 450px;
+        }
+      }
+      @media screen and (min-width: 575px){
+        .container{
+          max-width: 540px;
+        }
+      }
+      @media screen and (min-width: 768px) {
+        .container{
+        max-width: 730px;
+        }
+      }
+      @media screen and (min-width: 992px) {
+        .container{
+          max-width: 960px;
+        }
+      }
+
+      @media screen and (min-width: 1200px){
+        .container{
+          max-width: 1170px;
+          }
+      }
+
+      @media (min-width: 1400px){
+        .container{
+          max-width: 1274px;
+        }
+      }
+
+      .privacy__block{
+        padding: 75px 0;
+        overflow: hidden;
+        width: 100%;
+      }
+
+      .content-privacy{
+        opacity: 0.8;
+        font-size: clamp(16px, 4vw, 18px);
+        color: #080101;
+        text-align: justify;
+      }
+
+      .content-privacy a{
+        transition: 0.3s ease;
+        color: #080101;
+      }
+
+      .content-privacy a:hover{
+        opacity: 0.5;
+      }
+
+      .content-privacy li {
+      list-style: circle;
+      margin: 0 24px;
+      padding:  6px 0;
+    }
+    .content-privacy p {
+      padding:  6px 0;
+    }
+      .header-background{
+        direction: initial;
+        position: relative;
+        width: 100%;
+        background-position: center;
+        background-size: cover;
+      }
+
+      .header-background::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 70%;
+        height: 100%;
+        background-image: url(pics/background_1920x10800.webp);
+        background-position: center;
+        clip-path: polygon(0% 100%, 100% 100%, 100% 0%, 50% 0%);
+        background-size: cover;
+        filter: brightness(0.9);
+        z-index: -1;
+        animation: backgroundAnimation 10s infinite ease;
+      }
+
+      @keyframes backgroundAnimation {
+        0% {
+          background-position: 0% 50%;
+        }
+        50% {
+          background-position: 100% 50%;
+        }
+        100% {
+          background-position: 0% 50%;
+        }
+      }
+
+      .header{
+        padding: 26px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: 38px;
+      }
+
+      .logo-header{
+        gap: 10px;
+        flex-direction: row;
+        display: flex;
+        align-items: center;
+      }
+
+      .logoImg-header img{
+        width: 37px;
+      }
+
+      .logoTitle-header h2{
+        -webkit-text-stroke: 1px var(--cb-1);
+        text-transform: uppercase;
+        transition: 0.3s ease;
+        color: #fff;
+        font-size: clamp(14px, 4vw, 18px);
+        margin: 0;
+      }
+
+      .logoTitle-header h2:hover{
+        opacity: 0.5;
+      }
+
+      .nav-toggle {
+        cursor: pointer;
+        width: 26px;
+        height: 26px;
+        position: relative;
+        z-index: 100;
+        overflow: hidden;
+      }
+
+      .nav-toggle span {
+        width: 18px;
+        height: 2px;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        background-color: #fff;
+        transition: all 0.5s;
+      }
+
+      .nav-toggle span:nth-of-type(2) {
+        top: calc(50% - 7px);
+      }
+
+      .nav-toggle span:nth-of-type(3) {
+        top: calc(50% + 7px);
+      }
+
+      .nav-toggle.active span:nth-of-type(1) {
+        display: none;
+      }
+
+      .nav-toggle.active span:nth-of-type(2) {
+        background-color: #fff;
+        top: 50%;
+        transform: translate(-50%, 0%) rotate(45deg);
+      }
+
+      .nav-toggle.active span:nth-of-type(3) {
+        background-color: #fff;
+        top: 50%;
+        transform: translate(-50%, 0%) rotate(-45deg);
+      }
+
+      .nav-panel {
+        z-index: 99;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        opacity: 0.9;
+        padding: 18px 38px;
+        background:  var(--cb-1);
+        transform: translateX(-110%);
+        transition: transform 0.5s;
+        box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+      }
+
+      .nav-panel.active {
+        transform: translateX(0);
+      }
+
+      .nav-panel nav {
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        height: 100vh;
+      }
+
+      .nav-panel ul {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding: 0;
+      }
+
+      .nav-panel li {
+        margin: 0;
+        padding: 0;
+        list-style-type: none;
+      }
+
+      .nav-link {
+        transition: 0.3s ease;
+        font-weight: bold;
+        text-align: center;
+        font-size: clamp(18px, 4vw, 22px);
+        color: #fff;
+      }
+
+      .nav-link:hover {
+        opacity: 0.5;
+      }
+
+      .header-content{
+        padding: 100px 0;
+        display: flex;
+        flex-direction: column;
+        width: 40%;
+        align-items: start;
+        gap: 26px;
+      }
+
+      .header-content h1{
+        text-transform: uppercase;
+        font-weight: bold;
+        font-size: clamp(30px, 4vw, 50px);
+        color: var(--cb-1);
+      }
+
+      .header-content h1::first-line {
+        color: var(--cb-5);
+      }
+
+      .header-content p{
+        padding: 0;
+        font-size: clamp(18px, 4vw, 20px);
+        color: #080101;
+      }
+
+      .land-button{
+        border-radius: 26px;
+        border: 1px solid var(--cb-1);
+        cursor: pointer;
+        font-weight: bold;
+        transition: 0.5s ease;
+        padding: 10px 18px;
+        font-size: clamp(14px, 4vw, 16px);
+        text-align: center;
+        background-color: transparent;
+        color: var(--cb-1);
+      }
+
+      .land-button:hover{
+        color: #fff;
+        background-color: var(--cb-1);
+      }
+
+      .about{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 75px;
+        padding: 75px 0;
+      }
+
+      .about-img{
+        flex: 1;
+      }
+
+      .about-img img{
+        height: 100%;
+        object-fit: cover;
+        width: 100%;
+      }
+
+      .about-content{
+        padding: 38px 0;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        gap: 26px;
+        justify-content: center;
+      }
+
+      .about-content h2{
+        line-height: normal;
+        border-left: 4px solid var(--cb-5);
+        padding-left: 5px;
+        font-weight: bold;
+        font-size: clamp(30px, 4vw, 40px);
+        color: #080101;
+      }
+
+      .about-content p{
+        padding: 0;
+        font-size: clamp(16px, 4vw, 18px);
+        color: #080101;
+      }
+
+      .service{
+        display: flex;
+        flex-direction: column;
+        gap: 75px;
+        padding: 75px 0;
+      }
+
+      .service-title{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 18px;
+      }
+
+      .service-title h2{
+        line-height: normal;
+        border-left: 4px solid var(--cb-5);
+        padding-left: 5px;
+        font-weight: bold;
+        font-size: clamp(30px, 4vw, 40px);
+        color: #080101;
+      }
+
+      .service-title p{
+        padding: 0;
+        font-size: clamp(16px, 4vw, 18px);
+        color: #080101;
+      }
+
+      .service-box{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 26px;
+      }
+
+      .service-card{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .service-card img{
+        width: 100%;
+        height: 259px;
+        object-fit: cover;
+      }
+
+      .service-card h5{
+        font-weight: normal;
+        font-size: clamp(16px, 4vw, 18px);
+        color: #080101;
+      }
+
+      .our-pricing{
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 26px;
+        padding: 75px 0;
+      }
+
+      .pricing-box{
+        transition: 0.3s ease;
+        display: flex;
+        flex-direction: column;
+        gap: 26px;
+      }
+
+      .pricing-card{
+        display: flex;
+        flex-direction: column;
+      }
+
+      .pricing-title{
+        background-color: var(--cb-1);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 10px;
+        padding: 24px;
+      }
+
+      .pricing-title span{
+        line-height: normal;
+        color: #fff;
+        font-size: clamp(22px, 4vw, 30px);
+      }
+
+      .pricing-title h2{
+        font-weight: bold;
+        text-transform: uppercase;
+        font-size: clamp(18px, 4vw, 22px);
+        color: #fff;
+      }
+
+      .pricing-content{
+        transition: 0.3s ease;
+        background-color: var(--cb-5);
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 18px;
+        padding: 26px;
+      }
+
+      .pricing-box:hover .pricing-content{
+        background-color: #FF6F91;
+      }
+
+      .pricing-content h5{
+        font-weight: bold;
+        font-size: clamp(30px, 4vw, 50px);
+        color: #fff;
+      }
+
+      .pricing-content span{
+        border-radius: 26px;
+        background-color: #fff;
+        height: 6px;
+        width: 44px;
+      }
+
+      .pricing-list{
+        list-style: none;
+        display: flex;
+        flex-direction: column;
+        gap: 18px;
+      }
+
+      .pricing-item{
+        padding: 0;
+        margin: 0;
+        color: #fff;
+        font-size: clamp(16px, 4vw, 18px)
+      }
+
+      .pricing-box .land-button{
+        margin: 0 auto;
+        transition: 0.3s ease !important;
+        color: #fff !important;
+        background-color: var(--cb-1) !important;
+      }
+
+      .pricing-box:hover .land-button{
+        border: 1px solid #FF6F91 !important;
+        background-color: #FF6F91 !important;
+      }
+
+      .article-content{
+        padding: 75px 0;
+        display: flex;
+        flex-direction: column;
+        gap: 75px;
+        position: relative;
+      }
+
+      .article-content h1{
+        direction: initial;
+        line-height: normal;
+        border-left: 4px solid var(--cb-5);
+        padding-left: 5px;
+        font-weight: bold;
+        font-size: clamp(30px, 4vw, 40px);
+        color: #080101;
+      }
+
+      .article-section{
+        display: flex;
+        flex-direction: row;
+        gap: 38px;
+        position: relative;
+      }
+
+      .article-image{
+        position: relative;
+        flex: 1;
+      }
+
+      .article-image img{
+        object-fit: contain;
+        box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+        width: 100%;
+        position: sticky;
+        top: 75px;
+      }
+
+      .article-box{
+        flex: 2;
+        display: flex;
+        flex-direction: column;
+        gap: 26px;
+      }
+
+      .article-text {
+        color: #080101;
+        font-size: clamp(16px, 4vw, 18px);
+      }
+
+      .article-text ul {
+        list-style: inside;
+      } 
+      .article-cost {
+        margin-top: 38px;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 6px;
+      }
+
+      .article-cost h5{
+        color: var(--cb-1);
+        font-size: clamp(30px, 4vw, 40px);
+        font-weight: bold;
+      }
+
+      .our-history{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        gap: 75px;
+        padding: 75px 0;
+      }
+
+      .history-content{
+        padding: 38px 0;
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        gap: 26px;
+        justify-content: center;
+      }
+
+      .history-content h2{
+        line-height: normal;
+        border-left: 4px solid var(--cb-5);
+        padding-left: 5px;
+        font-weight: bold;
+        font-size: clamp(30px, 4vw, 40px);
+        color: #080101;
+      }
+
+      .history-content p{
+        padding: 0;
+        font-size: clamp(16px, 4vw, 18px);
+        color: #080101;
+      }
+
+      .history-img-box{
+        flex: 1;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 26px;
+        flex-direction: row;
+      }
+
+      .history-img{
+        flex: 1;
+        height: 100%;
+      }
+
+      .history-img img{
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .history-img:last-child{
+        height: 90%;
+      }
+
+      .stats-lay{
+        background-color: var(--cb-5);
+      }
+
+      .stats{
+        padding: 75px 0;
+        display: flex;
+        flex-direction: column;
+        gap: 75px;
+      }
+
+      .stats h2{
+        margin: 0 auto;
+        text-align: center;
+        line-height: normal;
+        border-left: 4px solid #fff;
+        padding-left: 5px;
+        font-weight: bold;
+        font-size: clamp(30px, 4vw, 40px);
+        color: #fff;
+      }
+
+      .stats-box{
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 26px;
+      }
+
+      .stats-card{
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .stats-card svg{
+        width: 56px;
+        height: 56px;
+        fill: #fff;
+      }
+
+      .stats-card h5{
+        font-weight: bold;
+        color: #fff;
+        font-size: clamp(30px, 4vw, 40px);
+      }
+
+      .stats-card h1{
+        font-weight: normal;
+        color: #fff;
+        font-size: clamp(16px, 4vw, 18px);
+      }
+
+      .feedback{
+        padding: 75px 0;
+        display: flex;
+        flex-direction: column;
+        gap: 75px;
+      }
+
+      .feedback h2{
+        margin: 0 auto;
+        line-height: normal;
+        border-left: 4px solid var(--cb-5);
+        padding-left: 5px;
+        font-weight: bold;
+        font-size: clamp(30px, 4vw, 40px);
+        color: #080101;
+      }
+
+      .feedback-container {
+        border: 2px solid #080101;
+        direction: initial;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        position: relative;
+      }
+
+      .feedback-slider {
+        display: flex;
+        transition: transform 0.5s ease-in-out;
+        width: 100%;
+      }
+
+      .feedback-card {
+        min-width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 18px;
+        padding: 26px;
+      }
+
+      .feedback-card img {
+        width: 162px;
+        height: 162px;
+        object-fit: cover;
+      }
+
+      .feedback-card-box{
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        gap: 10px;
+      }
+
+      .feedback-card-box h5 {
+        display: flex;
+        flex-direction: row;
+        gap: 6px;
+        align-items: center;
+      }
+
+      .feedback-card-box h5 span{
+        color: #080101;
+        font-size: clamp(18px, 4vw, 22px);
+      }
+
+      .feedback-card-box h5 hr{
+        border: none;
+        border-radius: 26px;
+        background-color: var(--cb-5);
+        height: 6px;
+        width: 26px;
+      }
+
+      .feedback-card-box p {
+        opacity: 0.8;
+        font-size: clamp(16px, 4vw, 18px);
+        color: #080101;
+        padding: 0;
+      }
+
+      .contacts-box{
+        display: flex;
+        justify-content: space-between;
+        flex-direction: row;
+        padding-top: 75px;
+      }
+
+      .maps{
+        flex: 1;
+      }
+
+      .maps iframe{
+        height: 100%;
+      }
+
+      .fields-form-lay{
+        flex: 1;
+        background-color: var(--cb-5);
+        padding: 26px;
+      }
+
+      .fields-form {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .fields-title{
+        direction: initial;
+        margin-bottom: 38px;
+        line-height: normal;
+        border-left: 4px solid #fff;
+        padding-left: 5px;
+        font-weight: bold;
+        font-size: clamp(30px, 4vw, 40px);
+        color: #fff;
+      }
+
+      .input-container {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .input-container label{
+        color: #fff;
+      }
+
+      .input-container .input-group-wrapper--input, .input-container .textarea-group-wrapper--input, .form button {
+        outline: none;
+        margin: 6px 0;
+      }
+
+      .input-container .input-group-wrapper--input {
+        border: none;
+        color: #080101;
+        background-color: #fff;
+        padding: 18px;
+        font-size: 16px;
+        line-height: 19px;
+      }
+
+      .input-container .textarea-group-wrapper--input {
+        border: none;
+        color: #080101;
+        background-color: #fff;
+        padding: 18px;
+        font-size: 16px;
+        line-height: 19px;
+        resize: vertical;
+        min-height: 38px;
+        max-height: 108px;
+      }
+
+      .input-container .input-group-wrapper--input::placeholder, .input-container .textarea-group-wrapper--input::placeholder{
+        color: #080101;
+      }
+
+      .check{
+        transition: 0.3s ease;
+        color: #fff;
+      }
+
+      .check:hover{
+        opacity: 0.5;
+      }
+
+      .form-check {
+        color: #fff;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        justify-content: flex-start;
+        padding: 18px 0;
+      }
+
+      .form-check .form-check-input{
+        margin: 0;
+      }
+
+      .fields-form .land-button{
+        border: 1px solid var(--cb-1) !important;
+        background-color: var(--cb-1) !important;
+        color: #fff !important;
+      }
+
+      .ui-checkbox {
+        --primary-color: #1677ff;
+        --secondary-color: #fff;
+        --primary-hover-color: #4096ff;
+        --checkbox-diameter: 20px;
+        --checkbox-border-radius: 5px;
+        --checkbox-border-color: #d9d9d9;
+        --checkbox-border-width: 1px;
+        --checkbox-border-style: solid;
+        --checkmark-size: 1.2;
+      }
+
+      .ui-checkbox,
+      .ui-checkbox *,
+      .ui-checkbox *::before,
+      .ui-checkbox *::after {
+        -webkit-box-sizing: border-box;
+        box-sizing: border-box;
+      }
+
+      .ui-checkbox {
+        -webkit-appearance: none;
+        -moz-appearance: none;
+        appearance: none;
+        width: var(--checkbox-diameter);
+        height: var(--checkbox-diameter);
+        border-radius: var(--checkbox-border-radius);
+        background: var(--secondary-color);
+        border: var(--checkbox-border-width) var(--checkbox-border-style) var(--checkbox-border-color);
+        -webkit-transition: all 0.3s;
+        -o-transition: all 0.3s;
+        transition: all 0.3s;
+        cursor: pointer;
+        position: relative;
+      }
+
+      .ui-checkbox::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        -webkit-box-shadow: 0 0 0 calc(var(--checkbox-diameter) / 2.5) var(--primary-color);
+        box-shadow: 0 0 0 calc(var(--checkbox-diameter) / 2.5) var(--primary-color);
+        border-radius: inherit;
+        opacity: 0;
+        -webkit-transition: all 0.5s cubic-bezier(0.12, 0.4, 0.29, 1.46);
+        -o-transition: all 0.5s cubic-bezier(0.12, 0.4, 0.29, 1.46);
+        transition: all 0.5s cubic-bezier(0.12, 0.4, 0.29, 1.46);
+      }
+
+      .ui-checkbox::before {
+        top: 40%;
+        left: 50%;
+        content: "";
+        position: absolute;
+        width: 4px;
+        height: 7px;
+        border-right: 2px solid var(--secondary-color);
+        border-bottom: 2px solid var(--secondary-color);
+        -webkit-transform: translate(-50%, -50%) rotate(45deg) scale(0);
+        -ms-transform: translate(-50%, -50%) rotate(45deg) scale(0);
+        transform: translate(-50%, -50%) rotate(45deg) scale(0);
+        opacity: 0;
+        -webkit-transition: all 0.1s cubic-bezier(0.71, -0.46, 0.88, 0.6),opacity 0.1s;
+        -o-transition: all 0.1s cubic-bezier(0.71, -0.46, 0.88, 0.6),opacity 0.1s;
+        transition: all 0.1s cubic-bezier(0.71, -0.46, 0.88, 0.6),opacity 0.1s;
+      }
+
+      .ui-checkbox:hover {
+        border-color: var(--primary-color);
+      }
+
+      .ui-checkbox:checked {
+        background: var(--primary-color);
+        border-color: transparent;
+      }
+
+      .ui-checkbox:checked::before {
+        opacity: 1;
+        -webkit-transform: translate(-50%, -50%) rotate(45deg) scale(var(--checkmark-size));
+        -ms-transform: translate(-50%, -50%) rotate(45deg) scale(var(--checkmark-size));
+        transform: translate(-50%, -50%) rotate(45deg) scale(var(--checkmark-size));
+        -webkit-transition: all 0.2s cubic-bezier(0.12, 0.4, 0.29, 1.46) 0.1s;
+        -o-transition: all 0.2s cubic-bezier(0.12, 0.4, 0.29, 1.46) 0.1s;
+        transition: all 0.2s cubic-bezier(0.12, 0.4, 0.29, 1.46) 0.1s;
+      }
+
+      .ui-checkbox:active:not(:checked)::after {
+        -webkit-transition: none;
+        -o-transition: none;
+        -webkit-box-shadow: none;
+        box-shadow: none;
+        transition: none;
+        opacity: 1;
+      }
+
+      .site-footer {
+        background-color: var(--cb-5);
+        padding: 26px 0;
+      }
+
+      .footer-content {
+        display: flex;
+        flex-direction: column;
+        gap: 26px;
+      }
+
+      .footer-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: row;
+        gap: 26px;
+      }
+
+      .contact-info {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .contact-info a {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+        transition: 0.3s ease;
+      }
+
+      .contact-info a h5{
+        word-break: break-all;
+        flex: 1;
+        font-weight: normal;
+        color: #fff;
+        font-size: clamp(16px, 4vw, 18px);
+      }
+
+      .contact-info a svg{
+        fill: #fff;
+        width: 24px;
+        height: 24px;
+      }
+
+      .contact-info a:hover {
+        opacity: 0.5;
+      }
+
+      .policy-links {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .policy-links a {
+        transition: 0.3s ease;
+        color: #fff;
+        font-size: clamp(16px, 4vw, 18px);
+      }
+
+      .policy-links a:hover {
+        opacity: 0.5;
+      }
+
+      .footer-content p {
+        border-top: 0.2px solid #fff;
+        padding: 0;
+        padding-top: 26px;
+        text-align: center;
+        color: #fff;
+        font-size: clamp(16px, 4vw, 18px);
+      }
+
+      .flex-col{
+        display: flex;
+        flex-direction: column;
+      }
+
+      @media (max-width: 1199px) {
+        .header-background::before{
+          width: 60%;
+        }
+      }
+
+      @media (max-width: 991px) {
+        .header-background::before{
+          display: none;
+        }
+
+        .header-background{
+          background-color: #e9eefc;
+        }
+
+        .header-content{
+          width: 100%;
+        }
+
+        .nav-toggle span{
+          background-color: var(--cb-1);
+        }
+
+        .service-box{
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .our-pricing{
+          grid-template-columns: repeat(1, 1fr);
+        }
+
+        .stats-box{
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (max-width: 767px) {
+        .service-box{
+          grid-template-columns: repeat(1, 1fr);
+        }
+
+        .about{
+          flex-direction: column;
+        }
+
+        .about-content{
+          padding: 0;
+        }
+
+        .about-img img{
+          max-height: 50vh;
+        }
+
+        .article-section{
+          flex-direction: column;
+        }
+
+        .article-image img{
+          position: relative;
+          top: 0;
+        }
+
+        .our-history{
+          flex-direction: column;
+        }
+
+        .history-content{
+          padding: 0;
+        }
+
+        .history-img:last-child{
+          display: none;
+        }
+
+        .history-img img{
+          max-height: 50vh;
+        }
+
+        .contacts-box{
+          flex-direction: column;
+        }
+
+        .fields-form-lay{
+          padding: 75px 0;
+        }
+
+        .maps iframe{
+          height: revert-layer;
+        }
+
+        .feedback-card-box h5 hr{
+          display: none;
+        }
+
+        .feedback-card{
+          flex-direction: column;
+        }
+
+        .feedback-card img{
+          width: 100%;
+          height: 259px;
+        }
+
+      }
+
+      @media (max-width: 576px){
+        .container-comments{
+          margin: 0;
+        }
+        .stats-box{
+          grid-template-columns: repeat(1, 1fr);
+        }
+
+        .footer-header{
+          align-items: stretch;
+          flex-direction: column;
+        }
+
+        .feedback-card{
+          padding: 0;
+        }
+
+        .feedback-container{
+          border: none;
+        }
+      }
+
+      @media (max-width: 400px){
+        .container-comments{
+          margin: 0;
+        }
+      }
+    </style>
+
+    
+  </head>
+
+  <body>
+    
+
+    <div class="header-background userz__box">
+      <header class="header">
+        <a class="logo-header" href="./">
+          <div class="logoImg-header"><img src="main.png" alt="" /></div>
+          <div class="logoTitle-header"><h2>GlimmerSelltto</h2></div>
+        </a>
+        <div class="nav-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+
+        <div class="nav-panel">
+          <nav>
+            <ul>
+              <li><a class="nav-link" href="./">Home</a></li>
+              <li><a class="nav-link" href="./#aboutus">About us</a></li>
+              <li><a class="nav-link" href="./#serv">Our Services</a></li>
+              
+              <li><a class="nav-link" href="./#comm">Comments</a></li>
+              
+            </ul>
+          </nav>
+        </div>
+      </header>
+
+      <div class="container">
+        <div class="header-content">
+          <h1>Expert advice for e-commerce</h1>
+          <p>We are attentive, competent, stable...</p>
+           
+        </div>
+      </div>
+    </div>
+
+    <script>
+      let navToggle = document.querySelector('.nav-toggle');
+      let navPanel = document.querySelector('.nav-panel');
+      let navLinks = document.querySelectorAll('.nav-link');
+      let body = document.body;
+
+      function closeNavPanel() {
+        navToggle.classList.remove('active');
+        navPanel.classList.remove('active');
+        body.style.overflow = 'auto';
+      }
+
+      navToggle.addEventListener('click', function () {
+        let isActive = navPanel.classList.toggle('active');
+        navToggle.classList.toggle('active', isActive);
+        body.style.overflow = isActive ? 'hidden' : 'auto';
+      });
+
+      navLinks.forEach(function (link) {
+        link.addEventListener('click', closeNavPanel);
+      });
+    </script>
+
+    
+
+  <div class="container">
+    <div class="privacy__block">
+        <div class="content-privacy"><div id="user-agreement-policy">
+  <section class="terms-introduction" id="introduction">
+    <p>We extend a warm welcome to GlimmerSelltto. Your access to and utilization of our website and associated services are contingent upon your acceptance of the stipulations outlined below. These terms establish a legally binding contract between you and GlimmerSelltto. We urge you to review these Terms of Service thoroughly. Should you find any provision unacceptable, you are required to cease using our website and services immediately.</p>
+    <p>This User Agreement delineates the mutual rights and obligations of both the user and GlimmerSelltto. It encompasses various critical aspects, including, but not limited to, user responsibilities, the safeguarding of personal information, data security protocols, intellectual property rights, disclaimers concerning warranties, limitations on liability, and procedures for dispute resolution. Our objective is to ensure utmost clarity and transparency regarding the operation of our services, in full observance of pertinent privacy and data protection legislation, such as the California Consumer Privacy Act where applicable, and recommendations pertaining to data gathering practices.</p>
+  </section>
+
+  <section class="terms-acceptance" id="acceptance">
+    <h2 class="section-box-title">Acceptance of Terms</h2>
+    <p>By engaging with or accessing our digital platform and its offerings, you affirm that you have read, comprehended, and willingly consent to abide by these Terms and all incorporated policies referenced herein. These conditions apply universally to all visitors and users, irrespective of whether they possess a registered account or interact with the site purely as a guest.</p>
+    <p>If you are utilizing our services on behalf of an organization, you attest that you possess the requisite authority to commit that organization to these terms. In such scenarios, "you" shall refer to the organization, and any mention of "you" will encompass the organization and all its affiliated entities.</p>
+  </section>
+
+  <section class="terms-user-obligations" id="user-obligations">
+    <h2 class="section-wrap-title">User Responsibilities and Account Management</h2>
+    <p>You commit to furnishing accurate and complete information when establishing an account or engaging with our services. The responsibility for securing and maintaining the confidentiality of any account credentials or login details rests solely with you. You bear full accountability for all activities conducted under your account and are obligated to promptly inform us of any unauthorized access or security breaches.</p>
+    <p>Furthermore, you pledge not to employ our website or services in any manner that infringes upon the rights of others, or that is illegal, abusive, or malicious. Prohibited actions include, but are not limited to, the transmission of harmful software, participation in fraudulent schemes, or the infringement of any intellectual property rights.</p>
+  </section>
+
+  <section class="terms-privacy" id="privacy-policy">
+    <h2 class="section-wrap-title">Privacy and Data Protection Principles</h2>
+    <p>Your privacy holds paramount importance for us at GlimmerSelltto. We are dedicated to processing your personal information with the utmost diligence and in strict adherence to all applicable laws and regulations. Our comprehensive Privacy Policy, which is an integral part of this agreement, details our methodologies for collecting, utilizing, and safeguarding personal data. This encompasses:</p>
+    <ul>
+      <li>The various categories of personal data we may gather, which include identifiers, contact details, and technical information such as your IP address and web browser type.</li>
+      <li>The explicit purposes for which your personal data is collected, including but not limited to, account provisioning, service enhancement, customer support, and marketing communications.</li>
+      <li>The procedures we employ for storing your personal data and the duration of its retention. We enforce rigorous data retention schedules, holding your information only as long as necessary to deliver our services and fulfill legal obligations.</li>
+    </ul>
+    <p>In adherence to prevailing data protection statutes, including provisions similar to the California Consumer Privacy Act, you are entitled to request information regarding your personal data, object to specific processing activities, and seek rectification or erasure of your data under qualifying circumstances. Should you desire further insight into our data practices or wish to exercise these rights, please reach out to us using the contact channels specified within our Privacy Policy.</p>
+    <p>We also deploy industry-standard security protocols to shield your personal information from unauthorized access, unwanted disclosure, alteration, or destruction. Nevertheless, while we endeavor to protect your data diligently, we cannot guarantee absolute security due to the inherent vulnerabilities associated with internet-based information systems.</p>
+  </section>
+
+  
+
+  <section class="terms-data-collection" id="data-collection">
+    <h2 class="section-container-title">Information Gathering, Processing, and Storage</h2>
+    <p>GlimmerSelltto collects both personal and non-personal data to facilitate the operation and continuous enhancement of our services. The information we amass is utilized for purposes such as delivering personalized service experiences, performing analytics, conducting marketing activities, and bolstering the security of our website.</p>
+    <p><strong>Data Collection:</strong> We may acquire data directly from users when they register for an account, update their profile details, or interact with our customer support. Additionally, technical data, including device specifics, system logs, and data from similar technologies, is automatically collected as you navigate our platform.</p>
+    <p><strong>Data Use:</strong> The collected information is instrumental in providing, maintaining, and refining our services. This includes tailoring user experiences, conducting research, and apprising you of promotions and updates that align with your interests. In certain instances, aggregated, non-personal data may be shared with third parties for analytical and research endeavors.</p>
+    <p><strong>Data Storage and Retention:</strong> Your personal information is securely housed in facilities with restricted access controls. We implement robust backup procedures and stringent access controls, limiting data access exclusively to authorized personnel. The duration for which your personal data is retained is determined by the specific purpose of its collection and relevant legal mandates. Once your personal data is no longer requisite for its intended purpose or upon your request, we will undertake appropriate measures to delete or anonymize such data.</p>
+    <p>Should you have any inquiries or request alterations to your personal data, including its deletion, please refer to the guidelines within our Privacy Policy, which delineate the submission process for such requests and the anticipated timeframe for their resolution.</p>
+  </section>
+
+  <section class="terms-intellectual-property" id="intellectual-property">
+    <h2 class="section-box-title">Proprietary Rights</h2>
+    <p>All materials accessible on GlimmerSelltto, encompassing text, visual elements, brand insignia, photographic content, audio files, digital downloads, and software, are the exclusive property of GlimmerSelltto or its licensed partners. These assets are safeguarded by applicable intellectual property laws. You are hereby granted a restricted, non-exclusive, non-transferable authorization to access and utilize our content solely for individual, non-commercial purposes.</p>
+    <p>You commit not to reproduce, duplicate, copy, sell, resell, or exploit any segment of our services without explicit written authorization from GlimmerSelltto. Any usage extending beyond the parameters of the granted licenses may lead to legal proceedings and financial liabilities for infringements of proprietary rights.</p>
+  </section>
+
+  <section class="terms-third-parties" id="third-party-services">
+    <h2 class="section-box-title">External Services and Hyperlinks</h2>
+    <p>Our digital platform may feature links directing to third-party websites and resources. These links are furnished purely for your convenience, and their inclusion does not signify our endorsement of the content or operational methodologies of any linked site. It is important to recognize that once you navigate away from our website, your interactions with these external sites will be governed by their respective terms and privacy policies.</p>
+    <p>GlimmerSelltto disclaims all responsibility and assumes no liability for any content, advertisements, products, or other materials made available on such third-party sites. We strongly advise you to review the terms and privacy policies of any third-party services you choose to engage with.</p>
+  </section>
+
+  <section class="terms-modifications" id="agreement-modifications">
+    <h2 class="section-wrap-title">Amendments to Terms and Policies</h2>
+    <p>GlimmerSelltto reserves the unilateral right to revise or modify this User Agreement at any juncture without prior notification. Any alterations will become effective immediately upon their publication on our website. Your continued engagement with our services subsequent to such changes will constitute your affirmation of the updated terms.</p>
+    <p>We recommend that you routinely examine this Agreement to stay abreast of any modifications. Should you disagree with the revised terms, you must discontinue your use of our website and services without delay.</p>
+  </section>
+
+  <section class="terms-license-termination" id="termination">
+    <h2 class="section-block-title">Cessation of Services</h2>
+    <p>We retain the prerogative to suspend or terminate your access to our website and services at any time for any reason, including, but not limited to, infractions of these terms. Such termination may be immediate and without prior notice.</p>
+    <p>Upon the cessation of your access, all licenses and rights bestowed upon you under this Agreement will instantly cease, and you must discontinue all utilization of our website and services. Any provisions of this Agreement which, by their inherent nature, are intended to persist beyond termination, will remain in full force and effect, including but not limited to, any obligations regarding liability or indemnification.</p>
+  </section>
+
+  <section class="terms-disclaimer" id="disclaimer">
+    <h2 class="section-box-title">Exclusion of Warranties</h2>
+    <p>Our website and services are offered on an "as-is" and "as-available" basis. GlimmerSelltto provides no representations or warranties, whether express or implied, concerning the functionality, availability, or utility of our services. This includes, but is not limited to, any implied warranties of merchantability, suitability for a specific purpose, or non-infringement.</p>
+    <p>While we endeavor to ensure accuracy and dependability, we do not guarantee that our website or the information contained within is devoid of errors, omissions, or other inaccuracies. Your engagement with our services is undertaken entirely at your own risk, and we shall not be held accountable for any direct, indirect, incidental, or consequential damages stemming from your access to or inability to use our website.</p>
+  </section>
+
+  <section class="terms-liability" id="limitation-liability">
+    <h2 class="section-container-title">Limits on Responsibility</h2>
+    <p>Under no circumstances shall GlimmerSelltto, its executives, board members, employees, or affiliated entities be held liable for any indirect, incidental, special, consequential, or punitive damages. This includes, but is not limited to, loss of profits, data, or other intangible losses, arising from (a) your interaction with or inability to interact with our services; (b) any conduct or content originating from a third party on our platform; or (c) unauthorized access, use, or modification of your transmissions or content.</p>
+    <p>This limitation of liability is applicable to all claims, irrespective of whether they are based on contract, tort, strict liability, or any other legal doctrine, even if we have been apprised of the potential for such damages.</p>
+  </section>
+
+  <section class="terms-indemnification" id="indemnification">
+    <h2 class="section-container-title">Indemnity Clause</h2>
+    <p>You agree to protect, defend, and absolve GlimmerSelltto, its officers, employees, and agents from any and all claims, liabilities, losses, damages, costs, or expenditures (including legal fees) that may arise from your violation of these terms or your improper use of our website or services. This indemnification obligation will remain binding even after the termination of this Agreement.</p>
+  </section>
+
+  <section class="terms-severability" id="severability">
+    <h2 class="section-block-title">Separability and Entirety of Agreement</h2>
+    <p>Should any stipulation of these Terms be determined to be invalid or unenforceable under applicable law, the remaining provisions shall nevertheless continue with full force and effect. The failure of GlimmerSelltto to exercise or enforce any right or provision of these Terms shall not be construed as a waiver of such right or provision.</p>
+    <p>This Agreement, incorporating our Privacy Policy by reference, represents the complete understanding between you and GlimmerSelltto pertaining to your use of our website and services, thereby superseding any prior agreements.</p>
+  </section>
+
+  <section class="terms-governing-law" id="governing-law">
+    <h2 class="section-container-title">Applicable Law and Dispute Resolution</h2>
+    <p>This Agreement shall be interpreted and enforced in accordance with the legal framework of the jurisdiction where our services are predominantly provided. All claims, disagreements, or controversies emerging from or in connection with this Agreement shall be adjudicated in the appropriate courts situated within that jurisdiction.</p>
+    <p>Any judicial action or proceeding related to this Agreement must be initiated exclusively in those courts, and you hereby consent to and waive any objections regarding the venue and jurisdiction of such courts.</p>
+  </section>
+
+  <section class="terms-notices" id="notices">
+    <h2 class="section-box-title">Official Communications</h2>
+    <p>GlimmerSelltto may disseminate notifications to you concerning these Terms through public announcements on the website, via electronic mail, or by other suitable channels. It is your responsibility to periodically review these Terms to remain cognizant of any modifications that could impact your rights and responsibilities under this Agreement.</p>
+    <p>Any formal notice or communication required or permitted under these Terms must be in written form and will be deemed properly delivered when transmitted electronically.</p>
+  </section>
+
+  <section class="terms-additional" id="additional-terms">
+    <h2 class="section-block-title">Supplementary Terms and Policy Integrations</h2>
+    <p>This Agreement may incorporate additional stipulations and guidelines through reference. For instance, if you opt to utilize specific functionalities of our services, such as participating in promotional campaigns or engaging with third-party integrations, you may become subject to further terms and conditions, which will be published on our website at the time of your participation.</p>
+    <p>Furthermore, our operational protocols concerning privacy and security are extensively detailed in our distinct Privacy Policy. By employing our website, you acknowledge that you have reviewed and comprehend these policies, recognizing them as essential components of this Agreement.</p>
+    <p>Should you require clarification on any facet of our terms or policies, we encourage you to convey your concerns to us. We are dedicated to furnishing transparent and intelligible information regarding our practices and strive to address all inquiries in a timely and satisfactory manner.</p>
+  </section>
+
+  <section class="terms-entirety" id="entire-agreement">
+    <h2 class="section-block-title">Concluding Provisions and Commencement Date</h2>
+    <p>This User Agreement takes effect as of 05/30/2026 and will remain fully operative unless terminated by either party as described herein. Each provision of this Agreement is independent and severable; should any provision be found to be invalid or unenforceable, such invalidity or unenforceability shall not impact the validity of the remaining provisions.</p>
+    <p>You acknowledge that your engagement with our website and services signifies your acceptance of these terms and your binding commitment to adhere to all directives contained herein. In the event of any discrepancy between this Agreement and any supplementary directives or policies, the stipulations outlined in this Agreement shall prevail.</p>
+  </section>
+
+  <section class="terms-contact" id="contact-information">
+    <h2 class="section-container-title">Support and Feedback Channels</h2>
+    <p>For any questions, concerns, or feedback pertaining to this User Agreement or any of our policies, we invite you to consult the comprehensive FAQ section available on our website. If further assistance is needed, please utilize the contact form provided on our site to submit your query. We highly value your input and will endeavor to resolve any issues as expeditiously as possible.</p>
+    <p>All inquiries are treated with seriousness and are managed in alignment with our commitment to data protection and user privacy. Kindly allow adequate time for us to review and respond to your communication.</p>
+  </section>
+
+  <section class="terms-additional-legal" id="additional-legal">
+    <h2 class="section-container-title">Legal Observance and Future Revisions</h2>
+    <p>GlimmerSelltto maintains its unwavering commitment to complying with all pertinent legislation concerning privacy, data collection, and consumer entitlements. We consistently update our operational methods and this Agreement to reflect the latest legal mandates and industry best practices, including privacy aspects potentially linked to domestic statutes like the California Consumer Privacy Act. Our policies may also reference measures designed to safeguard personal data by informing you of your rights to request data deletion, correction, and secure storage duration.</p>
+    <p>It is crucial to understand that while we strive for complete legal adherence, laws and regulations are subject to change, necessitating corresponding adaptations in our services. We encourage users to remain informed of any updates by regularly reviewing this Agreement and its associated policies.</p>
+  </section>
+
+  <section class="terms-conclusion" id="conclusion">
+    <h2 class="section-wrap-title">Concluding Statement and Ongoing Consent</h2>
+    <p>By persisting in your use of our website and services, you affirm your full understanding of all the aforementioned terms and explicitly consent to them. Your continued interaction with GlimmerSelltto signifies your ongoing acceptance of any revised terms or policies, which will be updated periodically.</p>
+    <p>We extend our gratitude for dedicating your time to read and comprehend our User Agreement. We appreciate the trust you place in us and remain dedicated to cultivating an environment that honors your legal rights and privacy, while delivering high-quality services designed for your benefit.</p>
+    <p>Should you disagree with these terms in their entirety, please immediately cease all use of the website and services. We trust that our dedication to clear policies and legal compliance will encourage you to fully enjoy the advantages GlimmerSelltto provides.</p>
+  </section>
+</div></div> 
+    </div>
+  </div>
+
+
+
+    <div class="site-footer inventory-menuqi">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-header">
+            <div class="policy-links">
+              <a href="Privacy.html">Privacy policy</a>
+              <a href="terms-of-service.html">Terms & Conditions</a>
+              <a href="legal-disclaimer.html">Disclaimer</a>
+            </div>
+            
+          </div>
+          <p>&#169; 2026 GlimmerSelltto</p>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const contactInfo = document.querySelector(".contact-info");
+        const policyLinks = document.querySelector(".policy-links");
+        
+        if (!contactInfo && policyLinks) {
+            policyLinks.style.display = "flex";
+            policyLinks.style.flexDirection = "row";
+            policyLinks.style.flexWrap = "wrap";
+        }
+    });
+    </script>
+
+    
+
+</body>
+</html>
